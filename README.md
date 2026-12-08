@@ -11,17 +11,21 @@ macOS: Clang (Xcode Command Line Tools)
 ## How to Run
 ### macOS
 Compile the program:
-clang++ main.cpp -o prime_checker
+
+`clang++ main.cpp -o prime_checker`
 
 Run the executable:
-./prime_checker
+
+`./prime_checker`
 
 ### Windows & Linux
 Compile and link the program:
-g++ main.cpp -o prime_checker
+
+`g++ main.cpp -o prime_checker`
 
 Run the executable:
-./prime_checker
+
+`./prime_checker`
 
 ## Functionality
 - Prompts the user to enter an integer.
