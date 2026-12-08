@@ -5,7 +5,9 @@ A C++ program that determines whether an integer entered by the user is a prime 
 
 ## Prerequisites
 Ensure you have a C++ compiler installed:
+
 Windows & Linux: GCC
+
 macOS: Clang (Xcode Command Line Tools)
 
 ## How to Run
